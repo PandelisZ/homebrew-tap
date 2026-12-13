@@ -1,6 +1,6 @@
 cask "searchlight" do
-  version "0.2.1"
-  sha256 "660243a3f8d2be378e99664c6716ccfe0e50b530269380897987849b9a758392"
+  version "0.2.2"
+  sha256 "bdea0565818504efdedd824053f4877ef70ef3c486d90430b72759565ecae7cf"
 
   url "https://github.com/PandelisZ/searchlight/releases/download/v#{version}/Searchlight-#{version}-arm64.zip"
   name "Searchlight"
