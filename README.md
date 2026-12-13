@@ -28,4 +28,4 @@ brew trust --cask pandelisz/tap/searchlight
 brew install --cask pandelisz/tap/searchlight
 ```
 
-[Searchlight](https://github.com/PandelisZ/searchlight) is a macOS launcher for apps, Codex threads and Claude Code projects. The Apple silicon build is ad-hoc signed and not notarized.
+[Searchlight](https://github.com/PandelisZ/searchlight) is a macOS launcher for apps, Codex threads and Claude Code projects. The Apple silicon build requires macOS 26 or later and is ad-hoc signed and not notarized.
