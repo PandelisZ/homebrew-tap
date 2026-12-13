@@ -1,6 +1,6 @@
 cask "searchlight" do
-  version "0.6.0"
-  sha256 "3319545764306913cb0cff0f395768f1193949d0db166132df70a1670e4fb016"
+  version "0.6.1"
+  sha256 "62d37283951e69a5a39bc49ef565b488ad6cfe1c7971716ea1a5b0c7483c0239"
 
   url "https://github.com/PandelisZ/searchlight/releases/download/v#{version}/Searchlight-#{version}-arm64.zip"
   name "Searchlight"
@@ -18,7 +18,6 @@ cask "searchlight" do
   ]
 
   caveats <<~EOS
-    Searchlight is ad-hoc signed and not notarized by Apple.
     Press Option-Space to open it and Command-J to toggle agent search.
   EOS
 end
