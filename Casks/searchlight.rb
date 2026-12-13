@@ -8,7 +8,7 @@ cask "searchlight" do
   homepage "https://github.com/PandelisZ/searchlight"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Searchlight.app"
 
