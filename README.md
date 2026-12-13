@@ -22,6 +22,9 @@ release workflow on each tag; do not edit it by hand.
 ## Searchlight
 
 ```bash
+brew tap pandelisz/tap
+# Homebrew 7 and later, after reviewing the cask
+brew trust --cask pandelisz/tap/searchlight
 brew install --cask pandelisz/tap/searchlight
 ```
 
