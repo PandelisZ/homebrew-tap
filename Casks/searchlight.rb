@@ -1,10 +1,10 @@
 cask "searchlight" do
-  version "0.3.0"
-  sha256 "c048c96f3dfeb903b5cf95776ab1a34e2d12733e8b864ef57e6f450cf5921f4f"
+  version "0.4.0"
+  sha256 "357d03c8e6235ad4e997fd0e0c5020d4622b57148d24e213e9fad5d9c410f1b8"
 
   url "https://github.com/PandelisZ/searchlight/releases/download/v#{version}/Searchlight-#{version}-arm64.zip"
   name "Searchlight"
-  desc "Search applications, Codex threads and Claude Code projects"
+  desc "Search Mac apps, Codex and Claude threads, files and artifacts"
   homepage "https://github.com/PandelisZ/searchlight"
 
   depends_on arch: :arm64
