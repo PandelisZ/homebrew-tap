@@ -1,6 +1,6 @@
 cask "codex-remote" do
-  version "0.6.0"
-  sha256 "b0a0d312f6c7cc45b74ac8f39b99e0de84c39141f5bbe59724d3e3e94f7bb747"
+  version "0.6.1"
+  sha256 "88eaad0d157c3b19189d58ab103bd08c437494b4560878f652a2cfc70ac092f7"
 
   url "https://github.com/PandelisZ/codex-remote/releases/download/v#{version}/CodexRemote-#{version}.zip",
       verified: "github.com/PandelisZ/codex-remote/"
@@ -8,6 +8,7 @@ cask "codex-remote" do
   desc "Menu bar app that provisions cloud machines as remote Codex and Claude Code agents"
   homepage "https://codexremote.io/"
 
+  auto_updates true
   depends_on macos: ">= :sequoia"
 
   app "CodexRemote.app"
