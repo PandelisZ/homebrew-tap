@@ -1,6 +1,6 @@
 cask "codex-remote" do
-  version "0.6.1"
-  sha256 "88eaad0d157c3b19189d58ab103bd08c437494b4560878f652a2cfc70ac092f7"
+  version "0.7.0"
+  sha256 "69216377a85855bfaed361332a1b9d963fd59b9183a9af6660b4886b2a1fff64"
 
   url "https://github.com/PandelisZ/codex-remote/releases/download/v#{version}/CodexRemote-#{version}.zip",
       verified: "github.com/PandelisZ/codex-remote/"
